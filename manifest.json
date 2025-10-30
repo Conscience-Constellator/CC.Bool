@@ -1,0 +1,8 @@
+{
+  "project_root": ".",
+  "modules": "CC.Bool",
+  "entry_points": "",
+  "priority": "",
+  "repo_urls": "https://github.com/Conscience-Constellator/Bool",
+  "notes": "No mains"
+}
